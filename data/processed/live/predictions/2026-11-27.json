@@ -1,0 +1,48 @@
+{
+  "date": "2026-11-27",
+  "generated_at_utc": "2026-11-28T19:40:43Z",
+  "unit": "fire cell-days",
+  "ci_level": 0.9,
+  "viirs_source": "noaa20",
+  "firms_source": "VIIRS_NOAA20_NRT",
+  "input_sha256": "d7127721acc95d3cd2a22ce0a44f053c2b2bfc637d65a48d9738dc694779a34f",
+  "viirs_detections": 18,
+  "model_version": "emulator-600dd4e106fb",
+  "calibration_sha256": "985950481fd1dcfeecc4dd29b6d89a377bc97731a48bf26c3ff88424a26b8d62",
+  "regions": [
+    {
+      "region": "peru",
+      "viirs_cell_days": 10,
+      "aqua_emulated": 1.97,
+      "aqua_predicted": 1.88,
+      "aqua_low": 0.0,
+      "aqua_high": 7.0
+    },
+    {
+      "region": "amazonia",
+      "viirs_cell_days": 0,
+      "aqua_emulated": 0.0,
+      "aqua_predicted": 0.0,
+      "aqua_low": 0.0,
+      "aqua_high": 0.0
+    },
+    {
+      "region": "sierra",
+      "viirs_cell_days": 5,
+      "aqua_emulated": 0.83,
+      "aqua_predicted": 0.68,
+      "aqua_low": 0.0,
+      "aqua_high": 3.0
+    },
+    {
+      "region": "costa",
+      "viirs_cell_days": 5,
+      "aqua_emulated": 1.14,
+      "aqua_predicted": 1.2,
+      "aqua_low": 0.0,
+      "aqua_high": 4.0
+    }
+  ],
+  "method": "Emulator probability that Aqua sees each VIIRS cell-day, summed, plus the Aqua-only residual rate; multiplied by the recent drift factor; range from a Poisson-lognormal predictive distribution whose spread was fitted on the calibration window.",
+  "sha256": "400a18520597b08fa4324a0700215dc28baf4658cbbeb8329b8844e5c9f24a17"
+}
