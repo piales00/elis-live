@@ -14,6 +14,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: live-predictions
@@ -67,3 +68,21 @@ jobs:
           fi
           git commit -m "data: prediction and score for $(date -u +%F)"
           git push
+
+      - name: Open an alert if any step failed
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          .github/scripts/alert.sh open live-run-failed \
+            "Live predictions failed ($(date -u +%F))" \
+            "The **Live predictions** run on $(date -u '+%F %H:%M') UTC failed. Logs: $RUN_URL"
+
+      - name: Close the alert after a successful run
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          .github/scripts/alert.sh close live-run-failed "Recovered: this run succeeded. $RUN_URL"

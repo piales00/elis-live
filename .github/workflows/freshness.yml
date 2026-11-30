@@ -1,0 +1,55 @@
+name: Freshness check
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+    inputs:
+      max_age_days:
+        description: "Maximum age in days of the newest sealed prediction (default 2)"
+        required: false
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Check the newest sealed prediction
+        id: age
+        env:
+          MAX_AGE_DAYS: ${{ inputs.max_age_days || '2' }}
+        run: |
+          latest=$(ls data/processed/live/predictions/*.json | sort | tail -1 | xargs basename | cut -d. -f1)
+          age=$(( ( $(date -u +%s) - $(date -u -d "$latest" +%s) ) / 86400 ))
+          echo "Newest sealed prediction: $latest ($age days old, limit $MAX_AGE_DAYS)"
+          echo "latest=$latest" >> "$GITHUB_OUTPUT"
+          echo "age=$age" >> "$GITHUB_OUTPUT"
+          echo "stale=$([ "$age" -gt "$MAX_AGE_DAYS" ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
+
+      - name: Open an alert if the feed is stale
+        if: steps.age.outputs.stale == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LATEST: ${{ steps.age.outputs.latest }}
+          AGE: ${{ steps.age.outputs.age }}
+          ACTIONS_URL: ${{ github.server_url }}/${{ github.repository }}/actions/workflows/live-predictions.yml
+        run: |
+          .github/scripts/alert.sh open live-feed-stale \
+            "Live feed is stale (last prediction $LATEST)" \
+            "The newest sealed prediction is **$LATEST**, $AGE days old. The daily **Live predictions** run probably did not start or did not commit. Check: $ACTIONS_URL"
+
+      - name: Close the alert when the feed is fresh again
+        if: steps.age.outputs.stale == 'false'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LATEST: ${{ steps.age.outputs.latest }}
+        run: |
+          .github/scripts/alert.sh close live-feed-stale "Recovered: newest sealed prediction is $LATEST."
