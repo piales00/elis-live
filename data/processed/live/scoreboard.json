@@ -1,7 +1,7 @@
 {
   "unit": "fire cell-days",
   "ci_level": 0.9,
-  "updated_at_utc": "2026-12-16T05:40:46Z",
+  "updated_at_utc": "2026-12-16T20:52:19Z",
   "rows": [
     {
       "date": "2026-11-12",
@@ -1425,7 +1425,7 @@
       "prediction_sha256": "4e7494a411420183273ae53c1b7d9cc09682639c4a9553daefd881cc77ca7a61",
       "prediction_generated_at_utc": "2026-12-15T09:41:55Z",
       "aqua_input_sha256": "64ed71a4446426389026d389501df269e707d1ea071bdada2d8e34ced1bc37c9",
-      "scored_at_utc": "2026-12-16T05:40:46Z"
+      "scored_at_utc": "2026-12-16T20:52:19Z"
     },
     {
       "date": "2026-12-14",
@@ -1441,7 +1441,7 @@
       "prediction_sha256": "4e7494a411420183273ae53c1b7d9cc09682639c4a9553daefd881cc77ca7a61",
       "prediction_generated_at_utc": "2026-12-15T09:41:55Z",
       "aqua_input_sha256": "64ed71a4446426389026d389501df269e707d1ea071bdada2d8e34ced1bc37c9",
-      "scored_at_utc": "2026-12-16T05:40:46Z"
+      "scored_at_utc": "2026-12-16T20:52:19Z"
     },
     {
       "date": "2026-12-14",
@@ -1457,7 +1457,7 @@
       "prediction_sha256": "4e7494a411420183273ae53c1b7d9cc09682639c4a9553daefd881cc77ca7a61",
       "prediction_generated_at_utc": "2026-12-15T09:41:55Z",
       "aqua_input_sha256": "64ed71a4446426389026d389501df269e707d1ea071bdada2d8e34ced1bc37c9",
-      "scored_at_utc": "2026-12-16T05:40:46Z"
+      "scored_at_utc": "2026-12-16T20:52:19Z"
     },
     {
       "date": "2026-12-14",
@@ -1473,7 +1473,7 @@
       "prediction_sha256": "4e7494a411420183273ae53c1b7d9cc09682639c4a9553daefd881cc77ca7a61",
       "prediction_generated_at_utc": "2026-12-15T09:41:55Z",
       "aqua_input_sha256": "64ed71a4446426389026d389501df269e707d1ea071bdada2d8e34ced1bc37c9",
-      "scored_at_utc": "2026-12-16T05:40:46Z"
+      "scored_at_utc": "2026-12-16T20:52:19Z"
     }
   ],
   "summary": [
