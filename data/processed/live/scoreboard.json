@@ -1,7 +1,7 @@
 {
   "unit": "fire cell-days",
   "ci_level": 0.9,
-  "updated_at_utc": "2026-12-22T18:54:07Z",
+  "updated_at_utc": "2026-12-23T18:47:00Z",
   "rows": [
     {
       "date": "2026-11-12",
@@ -1858,40 +1858,104 @@
       "prediction_generated_at_utc": "2026-12-21T20:53:41Z",
       "aqua_input_sha256": "6843849064afaf0f291414742646496f754d40fc0af79de42df51ebdc5487ae7",
       "scored_at_utc": "2026-12-22T18:54:07Z"
+    },
+    {
+      "date": "2026-12-21",
+      "region": "peru",
+      "viirs_source": "noaa20",
+      "predicted": 1.91,
+      "low": 0.0,
+      "high": 8.0,
+      "observed": 7,
+      "inside": true,
+      "error": 5.09,
+      "status": "scored",
+      "prediction_sha256": "ca9f66481214018f444fa9f1b7b0765cbc7ee6c4ef7f0b0bc00586fa75bb1bd4",
+      "prediction_generated_at_utc": "2026-12-22T18:54:09Z",
+      "aqua_input_sha256": "ad957e9f8c667c1f36917761383d600986051f51c02d7d2c9c49ad147698b7c4",
+      "scored_at_utc": "2026-12-23T18:47:00Z"
+    },
+    {
+      "date": "2026-12-21",
+      "region": "amazonia",
+      "viirs_source": "noaa20",
+      "predicted": 0.08,
+      "low": 0.0,
+      "high": 1.0,
+      "observed": 3,
+      "inside": false,
+      "error": 2.92,
+      "status": "scored",
+      "prediction_sha256": "ca9f66481214018f444fa9f1b7b0765cbc7ee6c4ef7f0b0bc00586fa75bb1bd4",
+      "prediction_generated_at_utc": "2026-12-22T18:54:09Z",
+      "aqua_input_sha256": "ad957e9f8c667c1f36917761383d600986051f51c02d7d2c9c49ad147698b7c4",
+      "scored_at_utc": "2026-12-23T18:47:00Z"
+    },
+    {
+      "date": "2026-12-21",
+      "region": "sierra",
+      "viirs_source": "noaa20",
+      "predicted": 1.71,
+      "low": 0.0,
+      "high": 6.0,
+      "observed": 3,
+      "inside": true,
+      "error": 1.29,
+      "status": "scored",
+      "prediction_sha256": "ca9f66481214018f444fa9f1b7b0765cbc7ee6c4ef7f0b0bc00586fa75bb1bd4",
+      "prediction_generated_at_utc": "2026-12-22T18:54:09Z",
+      "aqua_input_sha256": "ad957e9f8c667c1f36917761383d600986051f51c02d7d2c9c49ad147698b7c4",
+      "scored_at_utc": "2026-12-23T18:47:00Z"
+    },
+    {
+      "date": "2026-12-21",
+      "region": "costa",
+      "viirs_source": "noaa20",
+      "predicted": 0.12,
+      "low": 0.0,
+      "high": 1.0,
+      "observed": 1,
+      "inside": true,
+      "error": 0.88,
+      "status": "scored",
+      "prediction_sha256": "ca9f66481214018f444fa9f1b7b0765cbc7ee6c4ef7f0b0bc00586fa75bb1bd4",
+      "prediction_generated_at_utc": "2026-12-22T18:54:09Z",
+      "aqua_input_sha256": "ad957e9f8c667c1f36917761383d600986051f51c02d7d2c9c49ad147698b7c4",
+      "scored_at_utc": "2026-12-23T18:47:00Z"
     }
   ],
   "summary": [
     {
       "region": "peru",
-      "n_days": 22,
-      "coverage": 0.7727,
-      "mean_error": 6.22,
-      "mean_abs_error": 10.35,
-      "mean_abs_error_pct": 76.39
+      "n_days": 23,
+      "coverage": 0.7826,
+      "mean_error": 6.17,
+      "mean_abs_error": 10.12,
+      "mean_abs_error_pct": 76.31
     },
     {
       "region": "amazonia",
-      "n_days": 22,
-      "coverage": 0.7273,
-      "mean_error": 3.49,
-      "mean_abs_error": 5.34,
-      "mean_abs_error_pct": 73.95
+      "n_days": 23,
+      "coverage": 0.6957,
+      "mean_error": 3.47,
+      "mean_abs_error": 5.24,
+      "mean_abs_error_pct": 74.38
     },
     {
       "region": "sierra",
-      "n_days": 22,
-      "coverage": 0.8182,
-      "mean_error": 2.6,
-      "mean_abs_error": 4.69,
-      "mean_abs_error_pct": 86.06
+      "n_days": 23,
+      "coverage": 0.8261,
+      "mean_error": 2.54,
+      "mean_abs_error": 4.55,
+      "mean_abs_error_pct": 85.01
     },
     {
       "region": "costa",
-      "n_days": 22,
-      "coverage": 0.8636,
-      "mean_error": 0.13,
-      "mean_abs_error": 1.04,
-      "mean_abs_error_pct": 120.21
+      "n_days": 23,
+      "coverage": 0.8696,
+      "mean_error": 0.16,
+      "mean_abs_error": 1.03,
+      "mean_abs_error_pct": 118.6
     }
   ]
 }
