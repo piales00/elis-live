@@ -1,7 +1,7 @@
 {
   "unit": "fire cell-days",
   "ci_level": 0.9,
-  "updated_at_utc": "2026-12-30T19:10:27Z",
+  "updated_at_utc": "2026-12-31T19:38:26Z",
   "rows": [
     {
       "date": "2026-11-12",
@@ -2242,6 +2242,70 @@
       "prediction_generated_at_utc": "2026-12-29T19:43:18Z",
       "aqua_input_sha256": "64ed71a4446426389026d389501df269e707d1ea071bdada2d8e34ced1bc37c9",
       "scored_at_utc": "2026-12-30T19:10:27Z"
+    },
+    {
+      "date": "2026-12-29",
+      "region": "peru",
+      "viirs_source": "noaa20",
+      "predicted": 0.06,
+      "low": 0.0,
+      "high": 1.0,
+      "observed": null,
+      "inside": null,
+      "error": null,
+      "status": "no_aqua_data",
+      "prediction_sha256": "15766e49c22ca2d7cdbd0fda8711961d042a9d12987ceb4184bde6abb1fa0146",
+      "prediction_generated_at_utc": "2026-12-30T19:10:34Z",
+      "aqua_input_sha256": "64ed71a4446426389026d389501df269e707d1ea071bdada2d8e34ced1bc37c9",
+      "scored_at_utc": "2026-12-31T19:38:26Z"
+    },
+    {
+      "date": "2026-12-29",
+      "region": "amazonia",
+      "viirs_source": "noaa20",
+      "predicted": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "observed": null,
+      "inside": null,
+      "error": null,
+      "status": "no_aqua_data",
+      "prediction_sha256": "15766e49c22ca2d7cdbd0fda8711961d042a9d12987ceb4184bde6abb1fa0146",
+      "prediction_generated_at_utc": "2026-12-30T19:10:34Z",
+      "aqua_input_sha256": "64ed71a4446426389026d389501df269e707d1ea071bdada2d8e34ced1bc37c9",
+      "scored_at_utc": "2026-12-31T19:38:26Z"
+    },
+    {
+      "date": "2026-12-29",
+      "region": "sierra",
+      "viirs_source": "noaa20",
+      "predicted": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "observed": null,
+      "inside": null,
+      "error": null,
+      "status": "no_aqua_data",
+      "prediction_sha256": "15766e49c22ca2d7cdbd0fda8711961d042a9d12987ceb4184bde6abb1fa0146",
+      "prediction_generated_at_utc": "2026-12-30T19:10:34Z",
+      "aqua_input_sha256": "64ed71a4446426389026d389501df269e707d1ea071bdada2d8e34ced1bc37c9",
+      "scored_at_utc": "2026-12-31T19:38:26Z"
+    },
+    {
+      "date": "2026-12-29",
+      "region": "costa",
+      "viirs_source": "noaa20",
+      "predicted": 0.06,
+      "low": 0.0,
+      "high": 1.0,
+      "observed": null,
+      "inside": null,
+      "error": null,
+      "status": "no_aqua_data",
+      "prediction_sha256": "15766e49c22ca2d7cdbd0fda8711961d042a9d12987ceb4184bde6abb1fa0146",
+      "prediction_generated_at_utc": "2026-12-30T19:10:34Z",
+      "aqua_input_sha256": "64ed71a4446426389026d389501df269e707d1ea071bdada2d8e34ced1bc37c9",
+      "scored_at_utc": "2026-12-31T19:38:26Z"
     }
   ],
   "summary": [
